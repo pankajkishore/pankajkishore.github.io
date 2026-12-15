@@ -4,21 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pankaj Kishore — Staff Data Scientist</title>
-<meta name="description" content="Pankaj Kishore, Staff Data Scientist at Intuit. Payments experimentation, causal inference, applied ML.">
+<meta name="description" content="Pankaj Kishore, Staff Data Scientist at Intuit. Payments experimentation, causal inference, applied ML. From mechanical engineering to data science.">
 <style>
 :root{--fg:#1a1a1a;--muted:#555;--accent:#0b5cad;--bg:#fff;--card:#f6f7f9;--border:#e3e6ea}
 @media(prefers-color-scheme:dark){:root{--fg:#eee;--muted:#aaa;--accent:#6db3f2;--bg:#111;--card:#1b1e24;--border:#2a2f38}}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg);line-height:1.6}
-.wrap{max-width:820px;margin:0 auto;padding:48px 20px 80px}
-header{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-header img{width:120px;height:120px;border-radius:50%;object-fit:cover}
-h1{margin:0;font-size:2.2rem}h2{margin-top:44px;font-size:1.35rem;border-bottom:1px solid var(--border);padding-bottom:6px}
-.role{color:var(--muted);font-size:1.1rem;margin:4px 0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg);line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:56px 20px 80px}
+header{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+header img{width:150px;height:150px;border-radius:50%;object-fit:cover}
+h1{margin:0;font-size:2.6rem}h2{margin-top:52px;font-size:1.45rem;border-bottom:1px solid var(--border);padding-bottom:6px}
+.role{color:var(--muted);font-size:1.15rem;margin:4px 0}
 .links a{margin-right:14px;color:var(--accent);text-decoration:none;font-weight:600}
 .links a:hover{text-decoration:underline}
-.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 20px;margin:12px 0}
-.card h3{margin:0 0 4px;font-size:1.05rem}.card p{margin:4px 0;color:var(--muted)}
-a{color:var(--accent)}ul{padding-left:20px}footer{margin-top:60px;color:var(--muted);font-size:.9rem}
+.stats{display:flex;gap:16px;flex-wrap:wrap;margin:32px 0}
+.stat{flex:1;min-width:150px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--accent)}.stat span{color:var(--muted);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 22px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:1.1rem}.card p{margin:4px 0;color:var(--muted)}
+.timeline{border-left:3px solid var(--border);margin-left:8px;padding-left:26px}
+.timeline div{margin:22px 0;position:relative}
+.timeline div::before{content:"";position:absolute;left:-35px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--accent)}
+.timeline b{font-size:1.05rem}.when{color:var(--accent);font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.04em}
+a{color:var(--accent)}ul{padding-left:20px}footer{margin-top:64px;color:var(--muted);font-size:.9rem}
+.tags span{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px 14px;margin:4px 4px 4px 0;font-size:.92rem}
 </style>
 </head>
 <body>
@@ -27,7 +35,8 @@ a{color:var(--accent)}ul{padding-left:20px}footer{margin-top:60px;color:var(--mu
 <img src="profile.jpg" alt="Pankaj Kishore">
 <div>
 <h1>Pankaj Kishore</h1>
-<p class="role">Staff Data Scientist, Intuit — payments experimentation &amp; causal inference</p>
+<p class="role">Staff Data Scientist, Intuit</p>
+<p class="role">Payments experimentation · causal inference · applied ML</p>
 <p class="links">
 <a href="https://orcid.org/0009-0005-9713-4164">ORCID</a>
 <a href="https://www.linkedin.com/in/pankajkishore-utaustin/">LinkedIn</a>
@@ -39,12 +48,38 @@ a{color:var(--accent)}ul{padding-left:20px}footer{margin-top:60px;color:var(--mu
 </div>
 </header>
 
+<div class="stats">
+<div class="stat"><b>15 yrs</b><span>engineering &amp; data</span></div>
+<div class="stat"><b>$25M</b><span>annualised impact, payment-portal experimentation</span></div>
+<div class="stat"><b>50+/qtr</b><span>A/B tests on infra I built</span></div>
+<div class="stat"><b>4</b><span>papers &amp; articles</span></div>
+</div>
+
 <h2>About</h2>
-<p>I lead data science for the QuickBooks invoicing payments funnel at Intuit — the path from invoice sent to invoice paid. My work is experimentation: designing tests on the payment conversion portal, measuring them honestly, and turning readouts into shipped decisions. Before Intuit I led pricing and experimentation at Chegg and marketing analytics at Panasonic. MS in Information Technology &amp; Management, UT Austin.</p>
+<p>I lead data science for the QuickBooks invoicing payments funnel at Intuit — the path from invoice sent to invoice paid. My work is experimentation: designing tests on the payment conversion portal, measuring them honestly, and turning readouts into shipped decisions. The lever I own is payment-method mix — shifting payers from bank transfer toward debit and wallets without hurting conversion.</p>
+<p>Before Intuit, I led pricing, experimentation, and generative-AI evaluation at Chegg, and marketing analytics at Panasonic. I write about experimentation methods — powering mix experiments, clustering, CUPED — because the analysis choices are where tests quietly go wrong.</p>
+
+<h2>My journey: mechanical → software → data science</h2>
+<div class="timeline">
+<div><span class="when">2011 · Mechanical engineering</span><br><b>BTech, Mechanical Engineering</b> — Rajasthan Technical University. I started where things are physical: machines, tolerances, systems that either work or don't. That training stuck — I still think in systems, constraints, and failure modes.</div>
+<div><span class="when">2011–2017 · Software &amp; PLM</span><br><b>HCL Technologies, Project Lead → Technia Transcat, PLM Consultant (Pune).</b> Engineering software pulled me from designing parts to building the systems engineers use. Product lifecycle management taught me how data flows through large organizations — and how messy it gets.</div>
+<div><span class="when">2017–2018 · First ML</span><br><b>Tata Consultancy Services, IT Manager (Gurgaon).</b> Built a machine-learning model for customer behaviour and led an offshore data-science team. This is where software stopped being the product and became the tool — the questions got more interesting than the code.</div>
+<div><span class="when">2018–2019 · UT Austin</span><br><b>MS, Information Technology &amp; Management</b> — University of Texas at Austin (GPA 3.96). Formal training in analytics and ML, and my first publications: GANs and ML deployment on AWS Lambda, both in Towards Data Science. I later mentored MSITM students.</div>
+<div><span class="when">2021–2025 · Chegg</span><br><b>Staff Data Scientist / Lead — pricing &amp; experimentation.</b> Built the ML pricing platform for international expansion (+22% international checkout conversion, ~$4.5M/year incremental revenue), the experimentation infrastructure behind 50+ A/B tests a quarter, ad-targeting models, and a production GenAI tutoring system with its evaluation framework. Reviewed marketing-mix and attribution specs as the in-house causal-measurement expert.</div>
+<div><span class="when">2025–2026 · Panasonic</span><br><b>Staff Analyst, Marketing Analytics &amp; Insights.</b> Marketing measurement at staff level; interviewed senior and Staff-level candidates.</div>
+<div><span class="when">2026–present · Intuit</span><br><b>Staff Data Scientist — QuickBooks payments.</b> Own the sent-to-paid funnel end to end: dashboard, all experiments, DS partnership with Product, UX, and Engineering. Helped generate an annualised, Finance-approved $25M through experimentation on the payment conversion portal.</div>
+</div>
+<p>The thread through all of it: each step moved me closer to the decision. Mechanical engineering taught me systems. Software taught me scale. Data science is where I get to ask whether the system should change at all — and prove it.</p>
+
+<h2>Selected work</h2>
+<div class="card"><h3>Payment-method mix experimentation — Intuit</h3><p>Spread optimization on the QuickBooks payment portal: shifting payer mix from bank to debit/wallets without hurting conversion, judged by net realized revenue per sent invoice. Annualised Finance-approved impact $25M with the payments team.</p></div>
+<div class="card"><h3>ML pricing platform — Chegg</h3><p>Elasticity models, subscriber segmentation, local-currency pricing for Turkey and Latin America expansion. International checkout conversion +22%; contributed to 30% YoY global subscription revenue growth.</p></div>
+<div class="card"><h3>Experimentation infrastructure — Chegg</h3><p>Automated A/B testing platform with CUPED variance reduction and guardrail metrics: 50+ tests/quarter, checkout drop-off −15%, manual setup/reporting −60%. Adopted across product, marketing, and GTM.</p></div>
+<div class="card"><h3>GenAI tutoring &amp; evaluation — Chegg</h3><p>Production RAG/LLM conversational tutoring system and its evaluation framework: answer accuracy +35%, session engagement +28%.</p></div>
 
 <h2>Publications &amp; writing</h2>
-<div class="card"><h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7827538">Powering Payment-Method Mix Experiments</a></h3><p>Mechanism metrics, economics-derived guardrails, and honest booking. SSRN preprint, 2026.</p></div>
-<div class="card"><h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7827881">Cluster-Randomized Experiments with Invoice-Level Outcomes</a></h3><p>Design effects, CUPED at the randomization unit, and effective sample size. SSRN preprint, 2026.</p></div>
+<div class="card"><h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7827538">Powering Payment-Method Mix Experiments: Mechanism Metrics, Economics-Derived Guardrails, and Honest Booking</a></h3><p>SSRN preprint, 2026. Why revenue-per-invoice is the wrong metric to power mix tests on.</p></div>
+<div class="card"><h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7827881">Cluster-Randomized Experiments with Invoice-Level Outcomes: Design Effects, CUPED at the Randomization Unit, and Effective Sample Size</a></h3><p>SSRN preprint, 2026. 1M invoices can be 168k effective observations.</p></div>
 <div class="card"><h3><a href="https://medium.com/data-science/art-of-generative-adversarial-networks-gan-62e96a21bc35">Art of Generative Adversarial Networks</a></h3><p>Towards Data Science.</p></div>
 <div class="card"><h3><a href="https://medium.com/data-science/it-support-ticket-classification-and-deployment-using-machine-learning-and-aws-lambda-8ef8b82643b6">IT Support Ticket Classification and Deployment using ML and AWS Lambda</a></h3><p>Towards Data Science.</p></div>
 
@@ -52,18 +87,15 @@ a{color:var(--accent)}ul{padding-left:20px}footer{margin-top:60px;color:var(--mu
 <ul>
 <li>Reviewer, Academy of Management 2027 (CTO &amp; TIM divisions)</li>
 <li>Category Judge, Synopsys Championship Science &amp; Technology Fair 2027</li>
-<li>IEEE Member (Santa Clara Valley Section) · ACM Professional Member</li>
+<li>IEEE Member, Santa Clara Valley Section · ACM Professional Member</li>
 <li>Mentor, UT Austin MSITM program</li>
+<li>Candidate interviewing for senior/Staff data roles (Chegg, Panasonic)</li>
 </ul>
 
-<h2>Experience</h2>
-<ul>
-<li><strong>Intuit</strong> — Staff Data Scientist, payments experimentation (2026–present)</li>
-<li><strong>Panasonic</strong> — Staff Analyst, marketing analytics (2025–2026)</li>
-<li><strong>Chegg</strong> — Staff Data Scientist / Lead, pricing &amp; experimentation (2021–2025)</li>
-</ul>
+<h2>Skills</h2>
+<p class="tags"><span>Online experimentation</span><span>Causal inference</span><span>CUPED</span><span>Payment analytics</span><span>Pricing ML</span><span>Marketing mix / attribution</span><span>GenAI evaluation</span><span>LLM systems</span><span>Python</span><span>SQL</span></p>
 
-<footer>© Pankaj Kishore · <a href="https://orcid.org/0009-0005-9713-4164">orcid.org/0009-0005-9713-4164</a></footer>
+<footer>© Pankaj Kishore · Milpitas, CA · <a href="https://orcid.org/0009-0005-9713-4164">orcid.org/0009-0005-9713-4164</a></footer>
 </div>
 </body>
 </html>
